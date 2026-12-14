@@ -377,7 +377,7 @@ five-elements-causal-estimation/
 ### 联系作者
 
 - 作者：周南
-- 邮箱：3357424029@qq.com
+- 邮箱：contact@immortality-program.example.org
 
 ---
 
@@ -391,7 +391,7 @@ five-elements-causal-estimation/
 
 <div align="center">
 
-**Made with ❤️ by a passionate undergraduate researcher**
+**Independent Researcher**
 
 ---
 
